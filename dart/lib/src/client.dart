@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/lottery?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [numbers] (required) - The lottery game to lookup: powerball, megamillions, euromillions, or lottomax
-/// * [date] - Optional date for historical lookup (YYYY-MM-DD). Returns the nearest draw to this date. [format: date]
+/// * [numbers] (required) - The lottery game to lookup: powerball, megamillions, euromillions, or lottomax (mega millions and mega_millions are also accepted)
+/// * [date] - Optional date for historical lookup (YYYY-MM-DD). Returns the nearest draw within 30 days of this date; history depth varies by game, and a date outside it returns 404 with the covered range. [format: date]
 /// * [stats] - Include number frequency statistics over the last 100 draws
 class LotteryClient {
   final String apiKey;
