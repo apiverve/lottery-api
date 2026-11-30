@@ -35,7 +35,7 @@ paths:
           required: true
           description: >-
             The lottery game to lookup: powerball, megamillions, euromillions,
-            or lottomax
+            or lottomax (mega millions and mega_millions are also accepted)
           example: powerball
         - name: date
           in: query
@@ -44,7 +44,8 @@ paths:
           required: false
           description: >-
             Optional date for historical lookup (YYYY-MM-DD). Returns the
-            nearest draw to this date.
+            nearest draw within 30 days of this date; history depth varies by
+            game, and a date outside it returns 404 with the covered range.
           example: '2024-01-15'
         - name: stats
           in: query
