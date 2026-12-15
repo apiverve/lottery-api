@@ -57,64 +57,67 @@ class PremiumInfo {
 
 class LotteryData {
   String? drawDate;
+  String? jackpot;
+  num? multiplier;
+  LotteryDataNextdraw? nextDraw;
   List<num>? numbers;
   num? powerball;
-  String? jackpot;
+  String? lotteryType;
   num? jackpotValue;
   String? jackpotFormatted;
-  String? lotteryType;
-  LotteryDataNextdraw? nextDraw;
   LotteryDataStats? stats;
 
   LotteryData({
     this.drawDate,
+    this.jackpot,
+    this.multiplier,
+    this.nextDraw,
     this.numbers,
     this.powerball,
-    this.jackpot,
+    this.lotteryType,
     this.jackpotValue,
     this.jackpotFormatted,
-    this.lotteryType,
-    this.nextDraw,
     this.stats,
   });
 
   factory LotteryData.fromJson(Map<String, dynamic> json) => LotteryData(
       drawDate: json['drawDate'],
+      jackpot: json['jackpot'],
+      multiplier: json['multiplier'],
+      nextDraw: json['nextDraw'] != null ? LotteryDataNextdraw.fromJson(json['nextDraw']) : null,
       numbers: (json['numbers'] as List?)?.cast<num>(),
       powerball: json['powerball'],
-      jackpot: json['jackpot'],
+      lotteryType: json['lotteryType'],
       jackpotValue: json['jackpotValue'],
       jackpotFormatted: json['jackpotFormatted'],
-      lotteryType: json['lotteryType'],
-      nextDraw: json['nextDraw'] != null ? LotteryDataNextdraw.fromJson(json['nextDraw']) : null,
       stats: json['stats'] != null ? LotteryDataStats.fromJson(json['stats']) : null,
     );
 }
 
 class LotteryDataNextdraw {
+  String? cashValue;
+  num? cashValueValue;
   String? drawDate;
   String? jackpot;
   num? jackpotValue;
   String? jackpotFormatted;
-  String? cashValue;
-  num? cashValueValue;
 
   LotteryDataNextdraw({
+    this.cashValue,
+    this.cashValueValue,
     this.drawDate,
     this.jackpot,
     this.jackpotValue,
     this.jackpotFormatted,
-    this.cashValue,
-    this.cashValueValue,
   });
 
   factory LotteryDataNextdraw.fromJson(Map<String, dynamic> json) => LotteryDataNextdraw(
+      cashValue: json['cashValue'],
+      cashValueValue: json['cashValueValue'],
       drawDate: json['drawDate'],
       jackpot: json['jackpot'],
       jackpotValue: json['jackpotValue'],
       jackpotFormatted: json['jackpotFormatted'],
-      cashValue: json['cashValue'],
-      cashValueValue: json['cashValueValue'],
     );
 }
 
