@@ -73,42 +73,39 @@ $client = new Client(
   "status": "ok",
   "error": null,
   "data": {
-    "drawDate": "2026-10-26",
-    "numbers": [
-      18,
-      26,
-      49,
-      50,
-      54,
-      1
-    ],
-    "powerball": 1,
-    "jackpot": "$691 Million",
-    "jackpotValue": 691000000,
-    "jackpotFormatted": "$691 Million",
-    "lotteryType": "powerball",
+    "drawDate": "2026-12-07",
+    "jackpot": "$113 Million",
+    "multiplier": 3,
     "nextDraw": {
-      "drawDate": "2026-10-28",
-      "jackpot": "$716 Million",
-      "jackpotValue": 716000000,
-      "jackpotFormatted": "$716 Million",
-      "cashValue": "$307.2 Million",
-      "cashValueValue": 307200000
+      "cashValue": "$53 Million",
+      "cashValueValue": 53000000,
+      "drawDate": "2026-12-09",
+      "jackpot": "$126 Million",
+      "jackpotValue": 126000000,
+      "jackpotFormatted": "$126 Million"
     },
+    "numbers": [
+      3,
+      6,
+      19,
+      60,
+      69,
+      19
+    ],
+    "powerball": 19,
+    "lotteryType": "powerball",
+    "jackpotValue": 113000000,
+    "jackpotFormatted": "$113 Million",
     "stats": {
       "drawsAnalyzed": 100,
-      "since": "2026-03-09",
+      "since": "2026-04-15",
       "hotNumbers": [
         {
-          "number": 42,
-          "timesDrawn": 13
+          "number": 44,
+          "timesDrawn": 14
         },
         {
           "number": 3,
-          "timesDrawn": 12
-        },
-        {
-          "number": 64,
           "timesDrawn": 12
         },
         {
@@ -117,20 +114,24 @@ $client = new Client(
         },
         {
           "number": 14,
-          "timesDrawn": 11
+          "timesDrawn": 10
+        },
+        {
+          "number": 16,
+          "timesDrawn": 10
         }
       ],
       "coldNumbers": [
         {
-          "number": 1,
+          "number": 11,
           "timesDrawn": 3
         },
         {
-          "number": 34,
+          "number": 20,
           "timesDrawn": 3
         },
         {
-          "number": 39,
+          "number": 22,
           "timesDrawn": 3
         },
         {
@@ -138,48 +139,48 @@ $client = new Client(
           "timesDrawn": 3
         },
         {
-          "number": 20,
+          "number": 7,
           "timesDrawn": 4
         }
       ],
       "hotBonusNumbers": [
         {
-          "number": 3,
-          "timesDrawn": 8
-        },
-        {
           "number": 14,
           "timesDrawn": 7
         },
         {
-          "number": 1,
+          "number": 3,
+          "timesDrawn": 6
+        },
+        {
+          "number": 12,
           "timesDrawn": 6
         }
       ],
       "drawNumbers": [
         {
-          "number": 18,
-          "timesDrawn": 8,
-          "drawsSinceLast": 16
+          "number": 3,
+          "timesDrawn": 12,
+          "drawsSinceLast": 1
         },
         {
-          "number": 26,
+          "number": 6,
           "timesDrawn": 6,
-          "drawsSinceLast": 14
+          "drawsSinceLast": 29
         },
         {
-          "number": 49,
-          "timesDrawn": 8,
-          "drawsSinceLast": 12
-        },
-        {
-          "number": 50,
-          "timesDrawn": 10,
-          "drawsSinceLast": 2
-        },
-        {
-          "number": 54,
+          "number": 19,
           "timesDrawn": 7,
+          "drawsSinceLast": 19
+        },
+        {
+          "number": 60,
+          "timesDrawn": 8,
+          "drawsSinceLast": 9
+        },
+        {
+          "number": 69,
+          "timesDrawn": 6,
           "drawsSinceLast": 9
         }
       ]
