@@ -26,23 +26,24 @@ declare module '@apiverve/lottery' {
 
   interface LotteryNumbersData {
       drawDate:         Date | null;
+      jackpot:          null | string;
+      multiplier:       number | null;
+      nextDraw:         NextDraw;
       numbers:          (number | null)[];
       powerball:        number | null;
-      jackpot:          null | string;
+      lotteryType:      null | string;
       jackpotValue:     number | null;
       jackpotFormatted: null | string;
-      lotteryType:      null | string;
-      nextDraw:         NextDraw;
       stats:            Stats;
   }
   
   interface NextDraw {
+      cashValue:        null | string;
+      cashValueValue:   number | null;
       drawDate:         Date | null;
       jackpot:          null | string;
       jackpotValue:     number | null;
       jackpotFormatted: null | string;
-      cashValue:        null | string;
-      cashValueValue:   number | null;
   }
   
   interface Stats {
