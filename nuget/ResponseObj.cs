@@ -35,14 +35,23 @@ namespace APIVerve.API.LotteryNumbers
         [JsonProperty("drawDate")]
         public DateTimeOffset? DrawDate { get; set; }
 
+        [JsonProperty("jackpot")]
+        public string Jackpot { get; set; }
+
+        [JsonProperty("multiplier")]
+        public long? Multiplier { get; set; }
+
+        [JsonProperty("nextDraw")]
+        public NextDraw NextDraw { get; set; }
+
         [JsonProperty("numbers")]
         public long?[] Numbers { get; set; }
 
         [JsonProperty("powerball")]
         public long? Powerball { get; set; }
 
-        [JsonProperty("jackpot")]
-        public string Jackpot { get; set; }
+        [JsonProperty("lotteryType")]
+        public string LotteryType { get; set; }
 
         [JsonProperty("jackpotValue")]
         public long? JackpotValue { get; set; }
@@ -50,18 +59,18 @@ namespace APIVerve.API.LotteryNumbers
         [JsonProperty("jackpotFormatted")]
         public string JackpotFormatted { get; set; }
 
-        [JsonProperty("lotteryType")]
-        public string LotteryType { get; set; }
-
-        [JsonProperty("nextDraw")]
-        public NextDraw NextDraw { get; set; }
-
         [JsonProperty("stats")]
         public Stats Stats { get; set; }
     }
 
     public partial class NextDraw
     {
+        [JsonProperty("cashValue")]
+        public string CashValue { get; set; }
+
+        [JsonProperty("cashValueValue")]
+        public long? CashValueValue { get; set; }
+
         [JsonProperty("drawDate")]
         public DateTimeOffset? DrawDate { get; set; }
 
@@ -73,12 +82,6 @@ namespace APIVerve.API.LotteryNumbers
 
         [JsonProperty("jackpotFormatted")]
         public string JackpotFormatted { get; set; }
-
-        [JsonProperty("cashValue")]
-        public string CashValue { get; set; }
-
-        [JsonProperty("cashValueValue")]
-        public long? CashValueValue { get; set; }
     }
 
     public partial class Stats
